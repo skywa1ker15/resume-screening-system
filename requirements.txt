@@ -1,6 +1,3 @@
-pandas
-numpy
-nltk
-spacy
-scikit-learn
-matplotlib
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8

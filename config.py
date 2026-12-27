@@ -1,3 +1,4 @@
+# How much each skill counts when the job description asks for it.
 SKILLS_WEIGHTS = {
     "python": 5,
     "machine learning": 5,
@@ -17,5 +18,18 @@ SKILLS_WEIGHTS = {
     "java": 3,
     "c++": 3,
     "html": 2,
-    "css": 2
+    "css": 2,
 }
+
+# Other ways people write the same skill.
+SKILL_ALIASES = {
+    "scikit-learn": ["sklearn"],
+    "aws": ["amazon web services"],
+    "power bi": ["powerbi"],
+    "html": ["html5"],
+    "css": ["css3"],
+}
+
+# The final score runs from 0 to 100.
+SKILL_SHARE = 0.7
+SIMILARITY_SHARE = 0.3
